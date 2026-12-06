@@ -1,1 +1,3 @@
-The line stacks three instantly recognizable dev images — the Jenga-tower codebase, the untouchable magic number, and the desperately named fix function — and lands the punchline that the hack now runs something as serious as payroll. Every developer has lived all three, so the joke needs no setup.
+# Strategy
+
+The Jenga image lands instantly because every developer has shipped a fix while holding their breath, and the whispered plea to production turns that shared anxiety into the punchline.
