@@ -1,1 +1,1 @@
-One specific haunted-IKEA image that every dev instantly recognizes as their own tidy-on-the-surface, duct-taped-inside codebase, with the load-bearing TODO as the punchline.
+The line stacks three instantly recognizable dev images — the Jenga-tower codebase, the untouchable magic number, and the desperately named fix function — and lands the punchline that the hack now runs something as serious as payroll. Every developer has lived all three, so the joke needs no setup.
